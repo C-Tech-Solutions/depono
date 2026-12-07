@@ -6,7 +6,7 @@ Formerly **Clio Companion**, Depono is proprietary Windows software from C-Tech 
 
 ## Downloads
 
-**Depono v0.4.13 finds and shows updates sooner, signs in with the code Clio shows and fixes upload result counts. It is a public pilot for coordinated installation and update testing. General customer rollout is on hold.** See the [v0.4.13 release](https://github.com/C-Tech-Solutions/depono/releases/tag/v0.4.13) for downloads and [release information](RELEASE-NOTES.md) for scope. The macOS app is not part of this public release.
+**Depono v0.4.15 makes uploads simpler: one Add button for a folder or a ZIP file, one check before anything uploads, and problems explained in plain words. It is a public pilot for coordinated installation and update testing. General customer rollout is on hold.** See the [v0.4.15 release](https://github.com/C-Tech-Solutions/depono/releases/tag/v0.4.15) for downloads and [release information](RELEASE-NOTES.md) for scope. The macOS app is not part of this public release.
 
 Depono targets Windows x64 and installs for the current Windows user. Normal installation and updates do not require administrator credentials; organizational policies may restrict installation or downloads.
 

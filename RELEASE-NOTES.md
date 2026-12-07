@@ -1,3 +1,63 @@
+# Depono v0.4.15 — simpler uploads public pilot
+
+**Public pilot for coordinated installation and update testing. General customer rollout remains on hold.**
+
+This Windows x64 update:
+
+- **Adds a folder or a ZIP file with one Add button.** **Add** opens one Windows window. Choose a ZIP file and **Open**, or open a folder and choose **Select Folder**. Depono works out which one it is.
+  - You can also drop folders and ZIP files anywhere on the Depono window, several at once.
+  - While Depono stays open, **Add** opens in the folder your last pick came from.
+  - Subfolders are always included. ZIP files are unzipped and checked for you; a **Getting ready** strip shows progress.
+- **Shows one check before anything uploads.** After you choose the Clio folder with **Upload here**, the **Check before uploading** window lists each item: where it is on this PC, where it goes in Clio and the name of the new folder.
+  - **Start upload** uploads now. **Add to queue** adds it and waits for **Start**.
+  - **Add another…** adds more to the same check. **Change** picks a different Clio folder for one item, and **Remove** takes one item out.
+  - **Cancel** or Esc adds nothing.
+  - While another upload is running or paused, the check offers **Add to queue** only.
+  - When you add several items, the first destination question can send the others to the same Clio folder.
+  - If the Clio folder has the same name as the folder you are uploading, you now tick **Upload here anyway** before **Upload here** can be used.
+- **Shows two tabs: Uploads and Bates prep.** Ctrl+1 and Ctrl+2 open them.
+  - **Needs attention** appears as a third tab only when a production needs you. Uploads shows a short note with **Show me**, and Ctrl+3 opens the tab. Ctrl+4 is no longer used.
+  - The step-by-step ZIP page moved to **Help → More tools → Prepare a ZIP step by step**.
+  - One button starts and pauses uploads. F5 does the same.
+  - The upload list is named **In progress**. The Source and Files columns are gone from the list; both are still in **Details**. Less common row actions are under **More**.
+- **Explains problems in plain words.** Statuses are now **Stopped**, **Files changed**, **Needs help**, **Checking Clio** and **Final check**.
+  - A problem's window says what happened, **What to do** and what is **In Clio**. The technical text is folded under **Technical details**.
+  - The status bar shows one line with **Show details**, and tray messages are shorter.
+- **Opens the upload report with a plain summary.** The report starts with the result, where the files are in Clio, any name changes, what needs attention and what to do next. The CSV and JSON files are unchanged.
+- **Puts fewer settings on screen.** Once a Clio region has worked, the region list folds into a **Change region** link. The Clio login text is shorter.
+- **Simplifies Later on the update banner.** **Later** now hides the update notice until tomorrow, or until a newer version turns up. It no longer asks for a day, three days or a week.
+- **Shows a short What's new tour.** It opens once after the update, in four steps, for people who used an earlier version. **Help → What's new** opens it again.
+- **Rewrites Help and the FAQs** for the new way to add and upload.
+
+License entitlements are unchanged. The macOS app is not part of this public release.
+
+## Test the update flow
+
+In your existing Depono installation, choose **Help → Updates → Check now**.
+
+Once v0.4.15 has downloaded and been verified, the **Update ready** banner appears. Use **Restart to update**, or close the app normally when no protected work is running.
+- Minimizing to the tray does not install the update.
+- If automatic updates are disabled, install manually with the signed installer below.
+
+When Depono opens again, the What's new tour appears once.
+
+The update keeps your existing settings, credentials, installation identity, activation and saved work. Keep your current license in place during the update.
+
+Automatic checks still run every hour while Depono is running. There is also a check at startup, unless one was attempted recently. GitHub retry delays and your automatic-update setting are respected.
+
+## Release files
+
+- `DeponoSetup-v0.4.15-win-x64.exe`
+- `DeponoSetup-v0.4.15-win-x64.exe.sha256.txt`
+- `update-manifest.json`
+- `update-manifest.cat`
+
+Verify the installer publisher is **C-Tech Solutions LLC**.
+
+This pilot uses the stable channel so existing Depono installations can discover it. It is publicly downloadable; the pilot label does not restrict access.
+
+This release publishes no new EULA or privacy terms and does not change existing customer license rights.
+
 # Depono v0.4.13 — update and upload fixes public pilot
 
 **Public pilot for coordinated installation and update testing. General customer rollout remains on hold.**
